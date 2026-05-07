@@ -1,0 +1,22 @@
+{
+  "name": "trading-system",
+  "version": "1.0.0",
+  "description": "Three-module trading system: Pelosi (conviction), Hedge (confirmation), Chart (timing), MCM (orchestrator)",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "example": "node example-pelosi.js"
+  },
+  "keywords": [
+    "trading",
+    "congressional-trades",
+    "13f-filings",
+    "technical-analysis",
+    "institutional-conviction"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
